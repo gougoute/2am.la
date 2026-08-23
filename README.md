@@ -101,5 +101,6 @@
 ---
 
 **访问站点 → [https://www.2am.la](https://www.2am.la)**
+**加入我们的频道 → [https://t.me/pcgame_frees](https://t.me/pcgame_frees)]**
 
 如果这个项目对你有帮助，欢迎给仓库一个 ⭐，并把站点分享给有需要的朋友。
